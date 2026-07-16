@@ -5,9 +5,10 @@ Software Engineer | AI Systems Integration, Backend Architecture & Cybersecurity
 I am a software engineer focused on building intelligent, scalable systems. Whether I am integrating LLMs with databases, converting network traffic into AI-readable images, or building native mobile apps, I care about writing clean code and shipping real-world products. 
 
 ### 🏗️ Engineering Focus & Tech Stack
-* **Backend & ML Integration:** Python, FastAPI, Flask, PyTorch, OpenCV
-* **Core Systems & Security:** C++, Data Structures & Algorithms, Network Traffic Analysis
-* **Native Mobile Development:** Android Studio, Kotlin
+* **Languages & Core:** `C` | `C++` | `Python` | `JavaScript` | `SQL` | `Data Structures & Algorithms (DSA)`
+* **Security & Networking:** `Secure Routing` | `Penetration Testing` | `Packet Tracking` | `Network Analysis` | `Scapy` | `dpkt` | `Npcap` | `pypcap`
+* **Backend & AI:** `System Architecture` | `API Development` | `FastAPI` | `Hugging Face` | `OpenCV`
+* **Tools & Platforms:** `Docker` | `Git` | `Linux/Ubuntu` | `Postman` | `Cisco Packet Tracer` | `Android Studio` | `Wireshark` | `Versal`
 ---
 
 ### 🚀 Projects & Systems
